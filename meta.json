@@ -1,0 +1,20 @@
+{
+ "built_utc": "2026-12-05T04:20:49+00:00",
+ "data_asof": "2026-12-04",
+ "tickers_requested": 594,
+ "tickers_ok": 592,
+ "missing": [
+  "AES",
+  "TECH"
+ ],
+ "option_failures": [],
+ "files": [
+  "snapshot.csv",
+  "setups.csv",
+  "market.json",
+  "earnings.csv",
+  "universe.csv",
+  "ohlcv/<T>.csv",
+  "options/<T>.csv + options_meta.json + iv_history.csv + iv_rank.csv (from the intraday options job)"
+ ]
+}
